@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<!-- saved from url=(0045)file:///C:/Users/henri/Downloads/index_1.html -->
-<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Prototipagem — Curadoria de produto três vezes por semana. O que importa, sem ruído.">
 <title>Prototipagem — Newsletter de Produto</title>
-<link rel="preconnect" href="https://fonts.googleapis.com/">
-<link href="./Prototipagem — Newsletter de Produto_files/css2" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
   :root {
     --off-white: #FAF7F2;
@@ -348,7 +348,7 @@
 
   <nav class="topbar">
     <span class="topbar-brand">Prototipagem</span>
-    <a href="file:///C:/Users/henri/Downloads/index_1.html#assinar" class="topbar-cta">Assinar grátis</a>
+    <a href="#assinar" class="topbar-cta">Assinar grátis</a>
   </nav>
 
   <section class="hero">
@@ -358,7 +358,7 @@
     <div class="hero-underline"></div>
     <p class="hero-sub">O que está acontecendo em produto — reunido, contextualizado e direto na sua caixa de entrada.</p>
     <form class="hero-form" id="assinar" onsubmit="handleSubmit(event)">
-      <input type="email" placeholder="seu@email.com" required="">
+      <input type="email" placeholder="seu@email.com" required>
       <button type="submit">Assinar grátis</button>
     </form>
     <p class="hero-disclaimer">Gratuito · Terças, Quintas e Domingos · Cancele quando quiser</p>
@@ -426,7 +426,7 @@
     <h2 class="cta-final-title">5 minutos que <em>valem</em> a semana.</h2>
     <p class="cta-final-sub">Grátis. Sem spam. Só o que importa.</p>
     <form class="cta-final-form" onsubmit="handleSubmit(event)">
-      <input type="email" placeholder="seu@email.com" required="">
+      <input type="email" placeholder="seu@email.com" required>
       <button type="submit">Assinar grátis</button>
     </form>
     <p class="cta-final-disclaimer">Cancele quando quiser · in a nutshell 🥜</p>
@@ -441,11 +441,8 @@
   function handleSubmit(e) {
     e.preventDefault();
     const email = e.target.querySelector('input[type="email"]').value;
-    // Substituir pela URL do Beehiiv:
-    // window.location.href = 'https://prototipagem.beehiiv.com/subscribe?email=' + encodeURIComponent(email);
-    alert('Em breve! Conecte ao Beehiiv para ativar o formulário.');
+    window.location.href = 'https://prototipagem.beehiiv.com/subscribe?email=' + encodeURIComponent(email);
   }
 </script>
-
-
-</body></html>
+</body>
+</html>
